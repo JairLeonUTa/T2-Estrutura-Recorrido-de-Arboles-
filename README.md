@@ -5,6 +5,7 @@
 **Asignatura:** Estructura de Datos  
 **Curso:** Tercero B  
 **Tema:** Recorridos de árboles binarios: Inorden, Preorden, Postorden y BFS
+
 **Nombre:** Jair Alexander Leon Tusa
 
 ## Objetivo general
