@@ -83,42 +83,42 @@ java Main
 ## Ejercicio 1
 
 ### Ejecución en C++
-![Ejecución C++](assets/capturaC1.png)
+![Ejecución C++](capturas/capturaC1.png)
 
 ### Ejecución en Java
-![Ejecución Java](assets/capturaJ1.png)
+![Ejecución Java](capturas/capturaJ1.png)
 
 ## Ejercicio 2
 
 ### Ejecución en C++
-![Ejecución C++](assets/capturaC2.png)
+![Ejecución C++](capturas/capturaC2.png)
 
 ### Ejecución en Java
-![Ejecución Java](assets/capturaJ2.png)
+![Ejecución Java](capturas/capturaJ2.png)
 
 ## Ejercicio 3
 
 ### Ejecución en C++
-![Ejecución C++](assets/capturaC3.png)
+![Ejecución C++](capturas/capturaC3.png)
 
 ### Ejecución en Java
-![Ejecución Java](assets/capturaJ3.png)
+![Ejecución Java](capturas/capturaJ3.png)
 
 ## Ejercicio 4
 
 ### Ejecución en C++
-![Ejecución C++](assets/capturaC4.png)
+![Ejecución C++](capturas/capturaC4.png)
 
 ### Ejecución en Java
-![Ejecución Java](assets/capturaJ4.png)
+![Ejecución Java](capturas/capturaJ4.png)
 
 ## Ejercicio 5
 
 ### Ejecución en C++
-![Ejecución C++](assets/capturaC5.png)
+![Ejecución C++](capturas/capturaC5.png)
 
 ### Ejecución en Java
-![Ejecución Java](assets/capturaJ5.png)
+![Ejecución Java](capturas/capturaJ5.png)
 
 ## Explicación del caso real
 
